@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("InvoiceManagerWebApp")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+0e559923e83f918d72e8dc12bd1b6e639a33722d")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+0c9a2311a343f9c5eef600c23f964f65091c5cc3")]
 [assembly: System.Reflection.AssemblyProductAttribute("InvoiceManagerWebApp")]
 [assembly: System.Reflection.AssemblyTitleAttribute("InvoiceManagerWebApp")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
