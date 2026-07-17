@@ -446,22 +446,6 @@
           "buildTransitive/net6.0/_._": {}
         }
       },
-      "System.Net.Http.Json/10.0.10": {
-        "type": "package",
-        "compile": {
-          "lib/net10.0/_._": {
-            "related": ".xml"
-          }
-        },
-        "runtime": {
-          "lib/net10.0/_._": {
-            "related": ".xml"
-          }
-        },
-        "build": {
-          "buildTransitive/net8.0/_._": {}
-        }
-      },
       "System.Security.Cryptography.Pkcs/9.0.4": {
         "type": "package",
         "compile": {
@@ -498,6 +482,19 @@
         },
         "build": {
           "buildTransitive/net8.0/_._": {}
+        }
+      },
+      "DataAccess/1.0.0": {
+        "type": "project",
+        "framework": ".NETCoreApp,Version=v10.0",
+        "dependencies": {
+          "Microsoft.EntityFrameworkCore.SqlServer": "10.0.10"
+        },
+        "compile": {
+          "bin/placeholder/DataAccess.dll": {}
+        },
+        "runtime": {
+          "bin/placeholder/DataAccess.dll": {}
         }
       }
     }
@@ -1079,35 +1076,6 @@
         "useSharedDesignerContext.txt"
       ]
     },
-    "System.Net.Http.Json/10.0.10": {
-      "sha512": "pKr3WWNuN2zTGAkKqpFpQGBrdaTJYWuUzZbvMv6SvDcXLe7lUFUR+xzEaK7hQg+s5EG1RYFoOR26OHf42tt/Cg==",
-      "type": "package",
-      "path": "system.net.http.json/10.0.10",
-      "files": [
-        ".nupkg.metadata",
-        ".signature.p7s",
-        "Icon.png",
-        "PACKAGE.md",
-        "THIRD-PARTY-NOTICES.TXT",
-        "buildTransitive/net461/System.Net.Http.Json.targets",
-        "buildTransitive/net462/_._",
-        "buildTransitive/net8.0/_._",
-        "buildTransitive/netcoreapp2.0/System.Net.Http.Json.targets",
-        "lib/net10.0/System.Net.Http.Json.dll",
-        "lib/net10.0/System.Net.Http.Json.xml",
-        "lib/net462/System.Net.Http.Json.dll",
-        "lib/net462/System.Net.Http.Json.xml",
-        "lib/net8.0/System.Net.Http.Json.dll",
-        "lib/net8.0/System.Net.Http.Json.xml",
-        "lib/net9.0/System.Net.Http.Json.dll",
-        "lib/net9.0/System.Net.Http.Json.xml",
-        "lib/netstandard2.0/System.Net.Http.Json.dll",
-        "lib/netstandard2.0/System.Net.Http.Json.xml",
-        "system.net.http.json.10.0.10.nupkg.sha512",
-        "system.net.http.json.nuspec",
-        "useSharedDesignerContext.txt"
-      ]
-    },
     "System.Security.Cryptography.Pkcs/9.0.4": {
       "sha512": "cUFTcMlz/Qw9s90b2wnWSCvHdjv51Bau9FQqhsr4TlwSe1OX+7SoXUqphis5G74MLOvMOCghxPPlEqOdCrVVGA==",
       "type": "package",
@@ -1174,13 +1142,17 @@
         "system.security.cryptography.protecteddata.nuspec",
         "useSharedDesignerContext.txt"
       ]
+    },
+    "DataAccess/1.0.0": {
+      "type": "project",
+      "path": "DataAccess/DataAccess.csproj",
+      "msbuildProject": "DataAccess/DataAccess.csproj"
     }
   },
   "projectFileDependencyGroups": {
     "net10.0": [
-      "Microsoft.AspNetCore.App.Internal.Assets >= 10.0.10",
-      "Microsoft.EntityFrameworkCore.SqlServer >= 10.0.10",
-      "System.Net.Http.Json >= 10.0.10"
+      "DataAccess >= 1.0.0",
+      "Microsoft.AspNetCore.App.Internal.Assets >= 10.0.10"
     ]
   },
   "packageFolders": {
@@ -1190,11 +1162,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "Z:\\Document\\Project\\InvoiceManagerWebApp\\InvoiceManagerWebApp.csproj",
+      "projectUniqueName": "z:\\Document\\Project\\InvoiceManagerWebApp\\InvoiceManagerWebApp.csproj",
       "projectName": "InvoiceManagerWebApp",
-      "projectPath": "Z:\\Document\\Project\\InvoiceManagerWebApp\\InvoiceManagerWebApp.csproj",
+      "projectPath": "z:\\Document\\Project\\InvoiceManagerWebApp\\InvoiceManagerWebApp.csproj",
       "packagesPath": "C:\\Users\\USER\\.nuget\\packages\\",
-      "outputPath": "Z:\\Document\\Project\\InvoiceManagerWebApp\\obj\\",
+      "outputPath": "z:\\Document\\Project\\InvoiceManagerWebApp\\obj\\",
       "projectStyle": "PackageReference",
       "fallbackFolders": [
         "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
@@ -1215,7 +1187,11 @@
         "net10.0": {
           "framework": "net10.0",
           "targetAlias": "net10.0",
-          "projectReferences": {}
+          "projectReferences": {
+            "z:\\Document\\Project\\InvoiceManagerWebApp\\DataAccess\\DataAccess.csproj": {
+              "projectPath": "z:\\Document\\Project\\InvoiceManagerWebApp\\DataAccess\\DataAccess.csproj"
+            }
+          }
         }
       },
       "warningProperties": {
@@ -1240,14 +1216,6 @@
             "target": "Package",
             "version": "[10.0.10, )",
             "autoReferenced": true
-          },
-          "Microsoft.EntityFrameworkCore.SqlServer": {
-            "target": "Package",
-            "version": "[10.0.10, )"
-          },
-          "System.Net.Http.Json": {
-            "target": "Package",
-            "version": "[10.0.10, )"
           }
         },
         "imports": [
@@ -1686,17 +1654,5 @@
         }
       }
     }
-  },
-  "logs": [
-    {
-      "code": "NU1510",
-      "level": "Warning",
-      "warningLevel": 1,
-      "message": "PackageReference System.Net.Http.Json will not be pruned. Consider removing this package from your dependencies, as it is likely unnecessary.",
-      "libraryId": "System.Net.Http.Json",
-      "targetGraphs": [
-        "net10.0"
-      ]
-    }
-  ]
+  }
 }
