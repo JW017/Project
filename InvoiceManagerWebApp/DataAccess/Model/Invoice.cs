@@ -5,12 +5,10 @@ namespace DataAccess.Model
 
     public class Invoice
     {
-        public int InvoiceId { get; set; }
-        public int CompanyId { get; set; }
-        public required string InvoiceNumber { get; set; }
-        public DateTime InvoiceDate { get; set; }
-        public decimal TotalAmount { get; set; }
-        public ICollection<InvoiceItem> InvoiceItems { get; set; } = new List<InvoiceItem>();
+        public int invoiceNumber { get; set; }
+        public int companyId { get; set; }
+        public DateTime invoiceDate { get; set; }
+        public ICollection<InvoiceItem> invoiceItems { get; set; } = new List<InvoiceItem>();
     }
 
 }

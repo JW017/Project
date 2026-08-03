@@ -5,15 +5,13 @@ namespace DataAccess.Model
 
     public class Company
     {
-        public int CompanyId { get; set; }
-        public string CompanyName { get; set; } = string.Empty;
-        public required string Address { get; set; }
-        public required string City { get; set; }
-        public required string State { get; set; }
-        public required string ZipCode { get; set; }
-        public required string Country { get; set; }
-        public string Email { get; set; } = string.Empty;
-        public int Phone { get; set; }
+        public int companyId { get; set; }
+        public required string companyName { get; set; }
+        public required string address1 { get; set; }
+        public required string address2 { get; set; }
+        public required string address3 { get; set; }
+        public string companyTel { get; set; } = string.Empty;
+        public string companyEmail { get; set; } = string.Empty;
     }
 
 }
