@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "z:\\Document\\Project\\InvoiceManagerWebApp\\InvoiceManagerWebApp.csproj": {}
+    "Z:\\Document\\Project\\InvoiceManagerWebApp\\InvoiceManagerWebApp.csproj": {}
   },
   "projects": {
-    "z:\\Document\\Project\\InvoiceManagerWebApp\\DataAccess\\DataAccess.csproj": {
+    "Z:\\Document\\Project\\InvoiceManagerWebApp\\DataAccess\\DataAccess.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "z:\\Document\\Project\\InvoiceManagerWebApp\\DataAccess\\DataAccess.csproj",
+        "projectUniqueName": "Z:\\Document\\Project\\InvoiceManagerWebApp\\DataAccess\\DataAccess.csproj",
         "projectName": "DataAccess",
-        "projectPath": "z:\\Document\\Project\\InvoiceManagerWebApp\\DataAccess\\DataAccess.csproj",
+        "projectPath": "Z:\\Document\\Project\\InvoiceManagerWebApp\\DataAccess\\DataAccess.csproj",
         "packagesPath": "C:\\Users\\USER\\.nuget\\packages\\",
-        "outputPath": "z:\\Document\\Project\\InvoiceManagerWebApp\\DataAccess\\obj\\",
+        "outputPath": "Z:\\Document\\Project\\InvoiceManagerWebApp\\DataAccess\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
@@ -351,14 +351,14 @@
         }
       }
     },
-    "z:\\Document\\Project\\InvoiceManagerWebApp\\InvoiceManagerWebApp.csproj": {
+    "Z:\\Document\\Project\\InvoiceManagerWebApp\\InvoiceManagerWebApp.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "z:\\Document\\Project\\InvoiceManagerWebApp\\InvoiceManagerWebApp.csproj",
+        "projectUniqueName": "Z:\\Document\\Project\\InvoiceManagerWebApp\\InvoiceManagerWebApp.csproj",
         "projectName": "InvoiceManagerWebApp",
-        "projectPath": "z:\\Document\\Project\\InvoiceManagerWebApp\\InvoiceManagerWebApp.csproj",
+        "projectPath": "Z:\\Document\\Project\\InvoiceManagerWebApp\\InvoiceManagerWebApp.csproj",
         "packagesPath": "C:\\Users\\USER\\.nuget\\packages\\",
-        "outputPath": "z:\\Document\\Project\\InvoiceManagerWebApp\\obj\\",
+        "outputPath": "Z:\\Document\\Project\\InvoiceManagerWebApp\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
@@ -380,8 +380,8 @@
             "framework": "net10.0",
             "targetAlias": "net10.0",
             "projectReferences": {
-              "z:\\Document\\Project\\InvoiceManagerWebApp\\DataAccess\\DataAccess.csproj": {
-                "projectPath": "z:\\Document\\Project\\InvoiceManagerWebApp\\DataAccess\\DataAccess.csproj"
+              "Z:\\Document\\Project\\InvoiceManagerWebApp\\DataAccess\\DataAccess.csproj": {
+                "projectPath": "Z:\\Document\\Project\\InvoiceManagerWebApp\\DataAccess\\DataAccess.csproj"
               }
             }
           }
@@ -408,6 +408,16 @@
               "target": "Package",
               "version": "[10.0.10, )",
               "autoReferenced": true
+            },
+            "Microsoft.EntityFrameworkCore.SqlServer": {
+              "target": "Package",
+              "version": "[10.0.10, )"
+            },
+            "Microsoft.EntityFrameworkCore.Tools": {
+              "include": "Runtime, Build, Native, ContentFiles, Analyzers, BuildTransitive",
+              "suppressParent": "All",
+              "target": "Package",
+              "version": "[10.0.10, )"
             }
           },
           "imports": [
