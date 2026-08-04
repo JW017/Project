@@ -4,19 +4,18 @@ namespace DataAccess.Model
 {
     public class InvoiceItem
     {
-        public string InvoiceItemName { get; set; } = string.Empty;
 
-        public int InvoiceId { get; set; } //foreign key to Invoice
-
+        public int invoiceNumber { get; set; } //foreign key to Invoice
+        public string itemName { get; set; } = string.Empty;
         public Invoice Invoice { get; set; } = null!;
 
-        public string Description { get; set; } = string.Empty;
+        public string description { get; set; } = string.Empty;
 
-        public int Quantity { get; set; }
+        public int qty { get; set; }
 
-        public decimal UnitPrice { get; set; }
+        public decimal unitPrice { get; set; }
 
-        public decimal Amount { get; set; }
+        public decimal amount { get; set; }
     }
 
 }

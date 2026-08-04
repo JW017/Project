@@ -9,6 +9,8 @@ namespace DataAccess.Data
         public ApplicationDbContext(DbContextOptions<ApplicationDbContext> options) : base(options)
         {}
 
+        public DbSet<Invoice> Invoices { get; set; }
+
     }
 
 }
