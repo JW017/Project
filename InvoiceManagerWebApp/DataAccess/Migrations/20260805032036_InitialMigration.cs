@@ -12,6 +12,24 @@ namespace DataAccess.Migrations
         protected override void Up(MigrationBuilder migrationBuilder)
         {
             migrationBuilder.CreateTable(
+                name: "Companies",
+                columns: table => new
+                {
+                    companyId = table.Column<int>(type: "int", nullable: false)
+                        .Annotation("SqlServer:Identity", "1, 1"),
+                    companyName = table.Column<string>(type: "nvarchar(max)", nullable: false),
+                    address1 = table.Column<string>(type: "nvarchar(max)", nullable: false),
+                    address2 = table.Column<string>(type: "nvarchar(max)", nullable: false),
+                    address3 = table.Column<string>(type: "nvarchar(max)", nullable: false),
+                    companyTel = table.Column<string>(type: "nvarchar(max)", nullable: false),
+                    companyEmail = table.Column<string>(type: "nvarchar(max)", nullable: false)
+                },
+                constraints: table =>
+                {
+                    table.PrimaryKey("PK_Companies", x => x.companyId);
+                });
+
+            migrationBuilder.CreateTable(
                 name: "Invoices",
                 columns: table => new
                 {
@@ -26,7 +44,7 @@ namespace DataAccess.Migrations
                 });
 
             migrationBuilder.CreateTable(
-                name: "InvoiceItem",
+                name: "InvoiceItems",
                 columns: table => new
                 {
                     invoiceItemId = table.Column<int>(type: "int", nullable: false)
@@ -40,9 +58,9 @@ namespace DataAccess.Migrations
                 },
                 constraints: table =>
                 {
-                    table.PrimaryKey("PK_InvoiceItem", x => x.invoiceItemId);
+                    table.PrimaryKey("PK_InvoiceItems", x => x.invoiceItemId);
                     table.ForeignKey(
-                        name: "FK_InvoiceItem_Invoices_invoiceId",
+                        name: "FK_InvoiceItems_Invoices_invoiceId",
                         column: x => x.invoiceId,
                         principalTable: "Invoices",
                         principalColumn: "invoiceId",
@@ -50,8 +68,8 @@ namespace DataAccess.Migrations
                 });
 
             migrationBuilder.CreateIndex(
-                name: "IX_InvoiceItem_invoiceId",
-                table: "InvoiceItem",
+                name: "IX_InvoiceItems_invoiceId",
+                table: "InvoiceItems",
                 column: "invoiceId");
         }
 
@@ -59,7 +77,10 @@ namespace DataAccess.Migrations
         protected override void Down(MigrationBuilder migrationBuilder)
         {
             migrationBuilder.DropTable(
-                name: "InvoiceItem");
+                name: "Companies");
+
+            migrationBuilder.DropTable(
+                name: "InvoiceItems");
 
             migrationBuilder.DropTable(
                 name: "Invoices");
